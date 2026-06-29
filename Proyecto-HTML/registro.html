@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro | Descubre y aprende todo lo relacionado con el Desarrollo Full Stack </title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Descubre y aprende todo lo relacionado con el Desarrollo Full Stack.">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body>
+  <header>
+    <figure>
+      <img width="150"  src="img/common/logotipo-conquer-block.png" alt="Logo de la academia Conquer Blocks">   
+    </figure>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="quienes-somos.html">Quiénes somos</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li>Registro</li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+   <h1>Registrate</h1>
+   <p>Completa el formulario para registrarte en nuestra academia.</p>
+   <form action="post" enctype="multipart/form-data">
+    <p>
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" name="nombre">
+    </p>
+    <p>
+      <label for="birthday">Fecha de nacimiento</label>
+      <input type="date" id="birthday" name="birthday">
+    </p>
+    <p>
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" name="email" required>
+    </p>
+    <p>
+     <label for="direccion">Dirección</label>
+      <input type="text" id="direccion" name="direccion">
+    </p>
+    <p>
+      <label for="website">Sitio web</label>
+      <input type="url" id="website" name="website">
+    </p>
+    <p>
+      <label for="photo">Foto</label>
+      <input type="file" id="photo" name="photo">
+    </p>
+    <p>
+      <label for="Bio">Biografia</label><br>
+      <textarea id="Bio" name="Bio" cols="30" rows="5"></textarea>
+    </p>
+    <p>
+      <button>Registrate</button>
+      <input type="reset"value="Limpiar">
+    </p>
+   </form>
+  </main>
+
+    <footer>
+    <p>&copy; 2023 Conquer Blocks. Todos los derechos reservados.- <a href="aviso-legal.html">Aviso Legal</a></p>
+
+  </footer>
+
+
+</body>
+
+</html>
